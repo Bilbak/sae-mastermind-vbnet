@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Données locales et audio
+Joueurs.txt
+*.wav
+
+# OS
+Thumbs.db
+.DS_Store
